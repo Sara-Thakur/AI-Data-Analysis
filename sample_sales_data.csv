@@ -1,0 +1,21 @@
+Category,Subcategory,Product,Date,Revenue,Quantity,Region
+Electronics,Mobiles,iPhone 15,2024-01-01,1200,10,North
+Electronics,Mobiles,Samsung S24,2024-01-05,1100,12,South
+Electronics,Laptops,MacBook M3,2024-01-10,2500,5,West
+Electronics,Laptops,Dell XPS,2024-01-15,1800,8,East
+Furniture,Chairs,ErgoChair Pro,2024-02-01,450,20,North
+Furniture,Chairs,Gaming Throne,2024-02-05,600,15,South
+Furniture,Tables,Oak Desk,2024-02-10,850,7,West
+Furniture,Tables,Glass Table,2024-02-15,550,10,East
+Clothing,T-Shirts,Classic White,2024-03-01,25,100,North
+Clothing,T-Shirts,Graphic Tee,2024-03-05,30,80,South
+Clothing,Jeans,Slim Fit,2024-03-10,65,40,West
+Clothing,Jeans,Relaxed Fit,2024-03-15,60,45,East
+Groceries,Fruits,Apples,2024-04-01,10,200,North
+Groceries,Fruits,Bananas,2024-04-05,5,300,South
+Groceries,Drinks,Coffee Beans,2024-04-10,25,50,West
+Groceries,Drinks,Green Tea,2024-04-15,15,60,East
+Electronics,Mobiles,Pixel 8,2024-05-01,900,15,North
+Furniture,Chairs,Office Stool,2024-05-05,150,30,South
+Clothing,T-Shirts,Polo Shirt,2024-05-10,45,60,West
+Groceries,Fruits,Oranges,2024-05-15,8,250,East
